@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Savoria - Premium dining experience with exquisite cuisine, elegant ambiance, and exceptional service. Reserve your table today.">
+    <meta name="keywords" content="fine dining, restaurant, cuisine, reservations, gourmet food">
+    <meta name="author" content="Savoria Restaurant">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Savoria - Exquisite Dining Experience">
+    <meta property="og:description" content="Premium dining with exquisite cuisine and elegant ambiance">
+    <meta property="og:image" content="./assets/hero-bg.jpg">
+
+    <title>Savoria - Exquisite Dining Experience</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">Savoria</div>
+            <div class="loader-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <h1>Savoria<span class="highlight">.</span></h1>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#reservation" class="btn btn-primary">Reserve Table</a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+            <div class="floating-element element-1"></div>
+            <div class="floating-element element-2"></div>
+            <div class="floating-element element-3"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Welcome to Savoria</span>
+                <h1 class="hero-title">
+                    Exquisite Dining<br>
+                    <span class="gradient-text">Experience</span>
+                </h1>
+                <p class="hero-description">
+                    Indulge in a culinary journey where every dish tells a story.
+                    Our master chefs blend tradition with innovation to create unforgettable flavors.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">
+                        <span>Explore Menu</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#reservation" class="btn btn-secondary">
+                        <span>Book a Table</span>
+                    </a>
+                </div>
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <i class="fas fa-award"></i>
+                        <span>Michelin Star</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-utensils"></i>
+                        <span>Fine Dining</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-leaf"></i>
+                        <span>Fresh Ingredients</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="./assets/about-chef.jpg" alt="Master Chef">
+                        <div class="image-decoration"></div>
+                    </div>
+                    <div class="experience-badge">
+                        <h3>25+</h3>
+                        <p>Years of<br>Excellence</p>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-subtitle">Our Story</span>
+                    <h2 class="section-title">Crafting Culinary Excellence Since 1998</h2>
+                    <p class="about-text">
+                        At Savoria, we believe that dining is an art form. Our journey began with a simple vision:
+                        to create a space where exceptional food meets elegant ambiance. Today, we're proud to be
+                        recognized as one of the finest dining destinations.
+                    </p>
+                    <p class="about-text">
+                        Our master chefs source only the finest ingredients, combining traditional techniques with
+                        modern culinary innovation. Every dish is a masterpiece, meticulously crafted to delight
+                        your senses and create lasting memories.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Premium Ingredients</h4>
+                                <p>Sourced from local farms and international suppliers</p>
+                            </div>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Expert Chefs</h4>
+                                <p>Award-winning culinary team with decades of experience</p>
+                            </div>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Elegant Atmosphere</h4>
+                                <p>Sophisticated ambiance perfect for any occasion</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#reservation" class="btn btn-primary">Reserve Your Table</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Culinary Delights</span>
+                <h2 class="section-title">Our Signature Menu</h2>
+                <p class="section-description">
+                    Experience a symphony of flavors with our carefully curated menu
+                </p>
+            </div>
+
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="appetizers">Appetizers</button>
+                <button class="category-btn" data-category="mains">Main Course</button>
+                <button class="category-btn" data-category="desserts">Desserts</button>
+                <button class="category-btn" data-category="drinks">Drinks</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Appetizers -->
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-image">
+                        <img src="./assets/menu-1.jpg" alt="Truffle Risotto">
+                        <div class="menu-overlay">
+                            <span class="view-details">View Details</span>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Truffle Risotto</h3>
+                            <span class="price">$24</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Creamy arborio rice with black truffle, parmesan, and fresh herbs
+                        </p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Vegetarian</span>
+                            <span class="tag">Chef's Special</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-image">
+                        <img src="./assets/menu-2.jpg" alt="Seared Scallops">
+                        <div class="menu-overlay">
+                            <span class="view-details">View Details</span>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Seared Scallops</h3>
+                            <span class="price">$32</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Pan-seared scallops with cauliflower purée and citrus reduction
+                        </p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Gluten-Free</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Course -->
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="./assets/menu-3.jpg" alt="Wagyu Beef">
+                        <div class="menu-overlay">
+                            <span class="view-details">View Details</span>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Wagyu Beef Tenderloin</h3>
+                            <span class="price">$68</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Premium wagyu beef with seasonal vegetables and red wine jus
+                        </p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Premium</span>
+                            <span class="tag">Chef's Special</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="./assets/menu-4.jpg" alt="Sea Bass">
+                        <div class="menu-overlay">
+                            <span class="view-details">View Details</span>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Mediterranean Sea Bass</h3>
+                            <span class="price">$45</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Grilled sea bass with herb crust, roasted tomatoes, and olive tapenade
+                        </p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Fresh Catch</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="./assets/menu-5.jpg" alt="Chocolate Soufflé">
+                        <div class="menu-overlay">
+                            <span class="view-details">View Details</span>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Dark Chocolate Soufflé</h3>
+                            <span class="price">$18</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Decadent chocolate soufflé with vanilla bean ice cream
+                        </p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Signature</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="./assets/menu-6.jpg" alt="Crème Brûlée">
+                        <div class="menu-overlay">
+                            <span class="view-details">View Details</span>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Classic Crème Brûlée</h3>
+                            <span class="price">$15</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Silky vanilla custard with caramelized sugar and fresh berries
+                        </p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Classic</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-item-image">
+                        <img src="./assets/menu-7.jpg" alt="Wine Selection">
+                        <div class="menu-overlay">
+                            <span class="view-details">View Details</span>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Vintage Wine Selection</h3>
+                            <span class="price">$85</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Curated selection of premium wines from renowned vineyards
+                        </p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Premium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="drinks">
+                    <div class="menu-item-image">
+                        <img src="./assets/menu-8.jpg" alt="Signature Cocktails">
+                        <div class="menu-overlay">
+                            <span class="view-details">View Details</span>
+                        </div>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Signature Cocktails</h3>
+                            <span class="price">$16</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Handcrafted cocktails with premium spirits and fresh ingredients
+                        </p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Handcrafted</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Visual Journey</span>
+                <h2 class="section-title">Gallery</h2>
+                <p class="section-description">
+                    A glimpse into our culinary artistry and elegant ambiance
+                </p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="./assets/gallery-1.jpg" alt="Restaurant Interior">
+                    <div class="gallery-overlay">
+                        <h3>Elegant Dining Space</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./assets/gallery-2.jpg" alt="Gourmet Dish">
+                    <div class="gallery-overlay">
+                        <h3>Culinary Art</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./assets/gallery-3.jpg" alt="Wine Collection">
+                    <div class="gallery-overlay">
+                        <h3>Wine Cellar</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./assets/gallery-4.jpg" alt="Chef at Work">
+                    <div class="gallery-overlay">
+                        <h3>Master Chefs</h3>
+                    </div>
+                </div>
+                <div class="gallery-item wide">
+                    <img src="./assets/gallery-5.jpg" alt="Bar Area">
+                    <div class="gallery-overlay">
+                        <h3>Premium Bar</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./assets/gallery-6.jpg" alt="Plated Dessert">
+                    <div class="gallery-overlay">
+                        <h3>Sweet Creations</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="reservation section-padding">
+        <div class="container">
+            <div class="reservation-content">
+                <div class="reservation-info">
+                    <span class="section-subtitle">Make a Reservation</span>
+                    <h2 class="section-title">Reserve Your Table</h2>
+                    <p class="reservation-text">
+                        Book your table at Savoria and prepare for an unforgettable dining experience.
+                        Our team is ready to make your visit exceptional.
+                    </p>
+
+                    <div class="opening-hours">
+                        <h3>Opening Hours</h3>
+                        <div class="hours-list">
+                            <div class="hours-item">
+                                <span>Monday - Friday</span>
+                                <span>5:00 PM - 11:00 PM</span>
+                            </div>
+                            <div class="hours-item">
+                                <span>Saturday - Sunday</span>
+                                <span>12:00 PM - 11:30 PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-cards">
+                        <div class="info-card">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+1234567890">+1 (234) 567-890</a>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:reservations@savoria.com">reservations@savoria.com</a>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>123 Gourmet Street, Victoria Island, Lagos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reservation-form-wrapper">
+                    <form id="reservationForm" class="reservation-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Number of Guests</label>
+                                <select id="guests" name="guests" required>
+                                    <option value="">Select</option>
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 People</option>
+                                    <option value="3">3 People</option>
+                                    <option value="4">4 People</option>
+                                    <option value="5">5 People</option>
+                                    <option value="6+">6+ People</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Date</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Time</label>
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Special Requests (Optional)</label>
+                            <textarea id="message" name="message" rows="4"
+                                placeholder="Dietary restrictions, celebrations, seating preferences..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span class="btn-text">Confirm Reservation</span>
+                            <span class="btn-loader" style="display: none;">
+                                <i class="fas fa-spinner fa-spin"></i>
+                            </span>
+                        </button>
+                        <div class="form-success" id="formSuccess" style="display: none;">
+                            <i class="fas fa-check-circle"></i>
+                            <p>Reservation confirmed! We'll send you a confirmation email shortly.</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Visit Us</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="map-wrapper">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.7107794742947!2d3.4207822!3d6.428055!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8b2ae68280c1%3A0xdc9e87a367c3d9cb!2sVictoria%20Island%2C%20Lagos%2C%20Nigeria!5e0!3m2!1sen!2s!4v1234567890"
+                        width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <div class="contact-details-section">
+                    <h3>Find Us Here</h3>
+                    <p>We're located in the heart of Victoria Island, easily accessible and ready to welcome you.</p>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="TripAdvisor">
+                            <i class="fab fa-tripadvisor"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>Savoria<span class="highlight">.</span></h3>
+                    <p>Experience culinary excellence in an atmosphere of refined elegance. We look forward to serving
+                        you.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links-group">
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#menu">Menu</a></li>
+                            <li><a href="#gallery">Gallery</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Information</h4>
+                        <ul>
+                            <li><a href="#reservation">Reservations</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-contact">
+                        <h4>Contact</h4>
+                        <ul>
+                            <li><i class="fas fa-phone"></i> +1 (234) 567-890</li>
+                            <li><i class="fas fa-envelope"></i> info@savoria.com</li>
+                            <li><i class="fas fa-map-marker-alt"></i> 123 Gourmet Street<br>Victoria Island, Lagos</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Savoria Restaurant. All rights reserved. Crafted with passion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
